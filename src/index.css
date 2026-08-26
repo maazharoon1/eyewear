@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Bodoni Moda", "Playfair Display", Georgia, serif;
+  --font-display: "Italiana", "Bodoni Moda", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #FDFBF7;
+  --color-ivory-light: #FFFDF9;
+  --color-ivory-muted: #F3EFE6;
+  --color-ivory-border: #E8E2D5;
+  --color-taupe: #8E8474;
+  --color-taupe-light: #D9D2C7;
+  --color-taupe-dark: #5C5449;
+  --color-charcoal: #22211F;
+  --color-black-deep: #0E0D0C;
+  --color-champagne: #C5A880;
+  --color-champagne-light: #E8DCB8;
+  --color-champagne-dark: #9A7B50;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FDFBF7;
+    color: #1A1918;
+    overflow-x: hidden;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FDFBF7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D9D2C7;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #8E8474;
+  }
+}
+
+/* Luxury animations and transitions */
+.editorial-hero-text {
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+.tracking-luxury {
+  letter-spacing: 0.25em;
+}
+
+.tracking-ultra {
+  letter-spacing: 0.35em;
+}
+
+/* Image aspect ratios */
+.aspect-portrait-luxury {
+  aspect-ratio: 3 / 4;
+}
+
+.aspect-editorial {
+  aspect-ratio: 4 / 5;
+}
+
+.aspect-eyewear {
+  aspect-ratio: 16 / 10;
+}
